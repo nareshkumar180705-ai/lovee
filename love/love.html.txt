@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            background: linear-gradient(pink, lightcoral);
+            font-family: Arial;
+            padding-top: 100px;
+            color: white;
+        }
+        p {
+            font-size: 22px;
+            width: 70%;
+            margin: auto;
+            line-height: 1.6;
+        }
+        img {
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            background: red;
+            color: white;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <iframe width="0" height="0"
+src="https://www.youtube.com/embed/7d16CpWp-ok?autoplay=1&loop=1&playlist=7d16CpWp-ok">
+</iframe>
+    <!-- 📸 PHOTO -->
+    <img src="pooja.jpg" width="200">
+
+    <h1>I Love You Pooja ❤️</h1>
+
+    <p>
+        Pooja… un peru sollumbodhe oru soft feel varudhu… aana unna pesina apram dhaan puriyudhu, adhu feel illa, adhu oru habit aagiduchu ❤️<br><br>
+        Daily pesala na edho missing madhiri irukum… un sirippu simple ah irundhaalum, adhu enakku romba special…<br><br>
+        Short ah sollanum na, nee vandhadhum life konjam azhaga maariduchu di 😉
+    </p>
+
+    <a href="final.html">
+        <button>Next 💖</button>
+    </a>
+
+</body>
+</html>
